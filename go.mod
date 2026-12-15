@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/cert-manager/cert-manager v1.21.3
-	github.com/libdns/infomaniak v0.2.0
+	github.com/libdns/infomaniak v0.3.0
 	github.com/libdns/libdns v1.1.1
 	k8s.io/apiextensions-apiserver v0.37.2
 	k8s.io/apimachinery v0.37.2
